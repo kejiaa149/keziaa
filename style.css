@@ -1,0 +1,57 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Ojuju", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+header{
+    background-color:rgb(215, 107, 35);
+    padding: 15px;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav ul{ 
+    list-style: none;
+    display: flex;
+}
+header nav ul li{
+    margin-left: 75px;
+}
+header nav div h3{
+    margin-left: 20px;
+}
+header nav ul li a {
+    text-decoration: none;
+    color:rgb(77, 73, 73)
+}
+
+.foto {
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+    width: 50px;
+}
+
+header div{
+    display: flex;
+    gap: 1rem;
+}
+header nav ul li a.active,
+header nav ul li a:hover{
+    color: rgb(62, 241, 7);
+}
+.banner{
+    width: 100%;
+    overflow: hidden;
+}
+.banner{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
